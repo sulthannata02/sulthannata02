@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="195" viewBox="0 0 580 195" fill="none" role="img" aria-label="kobraa.chess - Realtime Fullstack Chess Platform">
+  <defs>
+    <clipPath id="p3-clip"><rect x="1" y="1" width="578" height="193" rx="14"/></clipPath>
+    <linearGradient id="p3-bg" x1="0" y1="0" x2="580" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C1A"/><stop offset="100%" stop-color="#0B1326"/>
+    </linearGradient>
+    <linearGradient id="p3-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      @keyframes p3-drift { 0% { transform: translateX(0px); } 100% { transform: translateX(-580px); } }
+      @keyframes p3-pulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.4; } }
+      .p3-layer { animation: p3-drift 22s linear infinite; }
+      .p3-dot   { animation: p3-pulse 2.2s ease-in-out infinite; }
+    </style>
+    <g id="p3-tile">
+      <rect x="440" y="92" width="16" height="16" stroke="#10B981" stroke-opacity="0.1" stroke-width="1"/>
+      <rect x="456" y="108" width="16" height="16" stroke="#10B981" stroke-opacity="0.1" stroke-width="1"/>
+      <rect x="472" y="92" width="16" height="16" stroke="#00F5D4" stroke-opacity="0.1" stroke-width="1"/>
+      <line x1="0" y1="138" x2="580" y2="138" stroke="#1E293B" stroke-width="0.6" stroke-dasharray="4 8" opacity="0.45"/>
+    </g>
+  </defs>
+  <g clip-path="url(#p3-clip)">
+    <rect x="0" y="0" width="580" height="195" fill="url(#p3-bg)"/>
+    <g class="p3-layer"><use href="#p3-tile" x="0"/><use href="#p3-tile" x="580"/></g>
+    <path d="M20 1 H560" stroke="url(#p3-top)" stroke-width="2.5" stroke-linecap="round"/>
+
+    <g transform="translate(26, 26)" fill="#10B981">
+      <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8z"/>
+    </g>
+    <text x="50" y="39" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">kobraa.chess</text>
+
+    <rect x="394" y="22" width="160" height="24" rx="12" fill="#0B2520" stroke="#10B981" stroke-opacity="0.38"/>
+    <circle cx="408" cy="34" r="3" fill="#10B981" class="p3-dot"/>
+    <text x="418" y="38" class="mono" font-size="10.5" font-weight="600" fill="#10B981">GO · WEBSOCKET</text>
+
+    <text x="26" y="68" class="mono" font-size="12" font-weight="600" fill="#00F5D4">Realtime Fullstack Chess Web App</text>
+    <text x="26" y="96" class="sans" font-size="13" fill="#94A3B8">Multiplayer matchmaking, live WebSocket moves, ELO</text>
+    <text x="26" y="116" class="sans" font-size="13" fill="#94A3B8">rating system &amp; clean domain-layered Go architecture.</text>
+
+    <rect x="26" y="144" width="76" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="38" y="160" class="mono" font-size="11" fill="#E2E8F0">Go/Gin</text>
+    <rect x="110" y="144" width="94" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="122" y="160" class="mono" font-size="11" fill="#E2E8F0">WebSocket</text>
+    <rect x="212" y="144" width="102" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="225" y="160" class="mono" font-size="11" fill="#E2E8F0">PostgreSQL</text>
+    <rect x="322" y="144" width="64" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="336" y="160" class="mono" font-size="11" fill="#E2E8F0">HTMX</text>
+
+    <text x="456" y="160" class="mono" font-size="11.5" font-weight="600" fill="#10B981">View Repo →</text>
+  </g>
+  <rect x="1" y="1" width="578" height="193" rx="14" stroke="#1E293B" stroke-width="1.3"/>
+</svg>
