@@ -9,9 +9,6 @@
   <a href="mailto:sulthannata@gmail.com">
     <img src="https://img.shields.io/badge/Email-sulthannata%40gmail.com-0B1220?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=050814" alt="Email" />
   </a>
-  <a href="https://x.com/sulthannata02">
-    <img src="https://img.shields.io/badge/X-@sulthannata02-0B1220?style=for-the-badge&logo=x&logoColor=38BDF8&labelColor=050814" alt="X" />
-  </a>
   <img src="https://komarev.com/ghpvc/?username=sulthannata02&label=VIEWS&color=00B8A9&style=for-the-badge" alt="Profile Views" />
   <!-- Optional: uncomment and replace with your LinkedIn / Portfolio URLs when ready
   <a href="https://linkedin.com/in/YOUR_USERNAME">
