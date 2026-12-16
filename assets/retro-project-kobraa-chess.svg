@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="214" viewBox="0 0 580 214" fill="none" role="img" aria-label="kobraa.chess - Retro RPG Cartridge Card">
+  <defs>
+    <style>
+      .px { shape-rendering: crispEdges; }
+      .mono { font-family: 'Cascadia Mono', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g class="px">
+    <rect x="6" y="0" width="568" height="214" fill="#070812"/>
+    <rect x="0" y="6" width="580" height="202" fill="#070812"/>
+    <rect x="8" y="4" width="564" height="206" fill="#B58BFF"/>
+    <rect x="4" y="8" width="572" height="198" fill="#B58BFF"/>
+    <rect x="10" y="10" width="560" height="194" fill="#181D3A"/>
+    <g fill="#26305E">
+      <rect x="28" y="10" width="90" height="4"/><rect x="28" y="16" width="90" height="4"/>
+      <rect x="462" y="10" width="90" height="4"/><rect x="462" y="16" width="90" height="4"/>
+    </g>
+
+    <rect x="24" y="26" width="532" height="164" fill="#12162E" stroke="#2F3B73" stroke-width="2"/>
+
+    <!-- Pixel Chess Crown Sprite -->
+    <rect x="38" y="40" width="56" height="56" fill="#0B0E20" stroke="#B58BFF" stroke-width="2"/>
+    <g transform="translate(48, 52)">
+      <rect x="4" y="26" width="28" height="6" fill="#B58BFF"/>
+      <rect x="6" y="10" width="24" height="14" fill="#B58BFF"/>
+      <rect x="2" y="4" width="6" height="8" fill="#EAE0FF"/>
+      <rect x="15" y="0" width="6" height="12" fill="#F7C948"/>
+      <rect x="28" y="4" width="6" height="8" fill="#EAE0FF"/>
+    </g>
+
+    <text x="108" y="62" class="sans" font-size="21" font-weight="800" fill="#F8FAFF">kobraa.chess</text>
+    <text x="108" y="84" class="mono" font-size="12" font-weight="700" fill="#B58BFF">Realtime Fullstack Chess Web App</text>
+
+    <rect x="424" y="40" width="118" height="24" fill="#202854" stroke="#B58BFF" stroke-width="2"/>
+    <text x="483" y="56" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#B58BFF">GO · WEBSOCKET</text>
+
+    <text x="38" y="118" class="sans" font-size="13" fill="#CBD6F6">Multiplayer matchmaking, live WebSocket moves, ELO ratings,</text>
+    <text x="38" y="138" class="sans" font-size="13" fill="#CBD6F6">and clean domain-layered Go architecture with HTMX SSR.</text>
+
+    <g class="mono" font-size="11" font-weight="700" fill="#F8FAFF">
+      <rect x="38" y="156" width="68" height="24" fill="#1E254B" stroke="#4D5A94" stroke-width="1.5"/><text x="72" y="172" text-anchor="middle">Go/Gin</text>
+      <rect x="114" y="156" width="84" height="24" fill="#1E254B" stroke="#4D5A94" stroke-width="1.5"/><text x="156" y="172" text-anchor="middle">WebSocket</text>
+      <rect x="206" y="156" width="92" height="24" fill="#1E254B" stroke="#4D5A94" stroke-width="1.5"/><text x="252" y="172" text-anchor="middle">PostgreSQL</text>
+      <rect x="306" y="156" width="54" height="24" fill="#1E254B" stroke="#4D5A94" stroke-width="1.5"/><text x="333" y="172" text-anchor="middle">HTMX</text>
+    </g>
+
+    <rect x="424" y="154" width="118" height="28" fill="#B58BFF"/>
+    <rect x="424" y="154" width="118" height="3" fill="#E3D2FF"/>
+    <text x="483" y="172" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0B1120">OPEN REPO ►</text>
+  </g>
+</svg>

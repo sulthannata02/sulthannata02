@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="226" viewBox="0 0 1200 226" fill="none" role="img" aria-label="Active Quests - Engineering Focus">
+  <defs>
+    <style>
+      .px { shape-rendering: crispEdges; }
+      .mono { font-family: 'Cascadia Mono', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer RPG Quest Window -->
+  <g class="px">
+    <rect x="6" y="0" width="1188" height="226" fill="#070812"/>
+    <rect x="0" y="6" width="1200" height="214" fill="#070812"/>
+    <rect x="8" y="4" width="1184" height="218" fill="#8FA2D8"/>
+    <rect x="4" y="8" width="1192" height="210" fill="#8FA2D8"/>
+    <rect x="12" y="8" width="1176" height="210" fill="#13172E"/>
+
+    <!-- QUEST 1 -->
+    <rect x="28" y="24" width="368" height="178" fill="#090B19"/>
+    <rect x="31" y="27" width="362" height="172" fill="#4DEEEA"/>
+    <rect x="34" y="30" width="356" height="166" fill="#181D3A"/>
+    <!-- Pixel Scroll Icon -->
+    <g transform="translate(50, 46)">
+      <rect x="4" y="0" width="24" height="28" fill="#F7C948"/>
+      <rect x="0" y="4" width="32" height="6" fill="#FFE89E"/>
+      <rect x="8" y="12" width="16" height="4" fill="#7D5611"/>
+      <rect x="8" y="18" width="12" height="4" fill="#7D5611"/>
+    </g>
+    <text x="96" y="58" class="mono" font-size="11.5" font-weight="700" fill="#4DEEEA">QUEST 01 // BACKEND</text>
+    <text x="96" y="79" class="sans" font-size="17" font-weight="800" fill="#F8FAFF">API &amp; Core Architecture</text>
+    <text x="50" y="114" class="sans" font-size="13" fill="#CBD6F6">Designing clean REST &amp; WebSocket APIs,</text>
+    <text x="50" y="134" class="sans" font-size="13" fill="#CBD6F6">Service Layers, JWT auth &amp; RBAC across</text>
+    <text x="50" y="154" class="sans" font-size="13" fill="#CBD6F6">Go, Laravel, Java Spring &amp; Python.</text>
+    <text x="50" y="182" class="mono" font-size="11.5" font-weight="700" fill="#38E58D">+ Fiber · Gin · Laravel 11 · Spring</text>
+
+    <!-- QUEST 2 -->
+    <rect x="416" y="24" width="368" height="178" fill="#090B19"/>
+    <rect x="419" y="27" width="362" height="172" fill="#38E58D"/>
+    <rect x="422" y="30" width="356" height="166" fill="#181D3A"/>
+    <!-- Pixel Castle / DB Block Icon -->
+    <g transform="translate(438, 46)">
+      <rect x="0" y="8" width="32" height="20" fill="#38E58D"/>
+      <rect x="0" y="2" width="8" height="6" fill="#8BF5BE"/>
+      <rect x="12" y="2" width="8" height="6" fill="#8BF5BE"/>
+      <rect x="24" y="2" width="8" height="6" fill="#8BF5BE"/>
+      <rect x="11" y="16" width="10" height="12" fill="#13172E"/>
+    </g>
+    <text x="484" y="58" class="mono" font-size="11.5" font-weight="700" fill="#38E58D">QUEST 02 // FULL-STACK</text>
+    <text x="484" y="79" class="sans" font-size="17" font-weight="800" fill="#F8FAFF">Database &amp; Web Systems</text>
+    <text x="438" y="114" class="sans" font-size="13" fill="#CBD6F6">Building full-stack apps backed by</text>
+    <text x="438" y="134" class="sans" font-size="13" fill="#CBD6F6">MySQL &amp; PostgreSQL paired with React,</text>
+    <text x="438" y="154" class="sans" font-size="13" fill="#CBD6F6">Next.js, Angular, Svelte &amp; HTMX.</text>
+    <text x="438" y="182" class="mono" font-size="11.5" font-weight="700" fill="#4DEEEA">+ MySQL · PostgreSQL · Docker</text>
+
+    <!-- QUEST 3 -->
+    <rect x="804" y="24" width="368" height="178" fill="#090B19"/>
+    <rect x="807" y="27" width="362" height="172" fill="#B58BFF"/>
+    <rect x="810" y="30" width="356" height="166" fill="#181D3A"/>
+    <!-- Pixel Crystal Icon -->
+    <g transform="translate(826, 46)">
+      <rect x="12" y="0" width="8" height="28" fill="#B58BFF"/>
+      <rect x="6" y="6" width="20" height="16" fill="#B58BFF"/>
+      <rect x="2" y="10" width="28" height="8" fill="#905EEB"/>
+      <rect x="10" y="8" width="6" height="6" fill="#EAE0FF"/>
+    </g>
+    <text x="872" y="58" class="mono" font-size="11.5" font-weight="700" fill="#B58BFF">QUEST 03 // WEB3 2026+</text>
+    <text x="872" y="79" class="sans" font-size="17" font-weight="800" fill="#F8FAFF">Decentralized Horizon</text>
+    <text x="826" y="114" class="sans" font-size="13" fill="#CBD6F6">Preparing the transition from Web2</text>
+    <text x="826" y="134" class="sans" font-size="13" fill="#CBD6F6">backends into Web3 architecture, smart</text>
+    <text x="826" y="154" class="sans" font-size="13" fill="#CBD6F6">contracts &amp; distributed protocol tooling.</text>
+    <text x="826" y="182" class="mono" font-size="11.5" font-weight="700" fill="#F7C948">+ Smart Contracts · Web3 Path</text>
+  </g>
+</svg>

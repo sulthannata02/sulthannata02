@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" fill="none" role="img" aria-label="16-Bit Pixel Divider">
+  <g shape-rendering="crispEdges">
+    <rect x="30" y="14" width="520" height="4" fill="#2A3260"/>
+    <rect x="650" y="14" width="520" height="4" fill="#2A3260"/>
+    <rect x="140" y="14" width="32" height="4" fill="#4DEEEA" opacity="0.55"/>
+    <rect x="360" y="14" width="20" height="4" fill="#38E58D" opacity="0.55"/>
+    <rect x="820" y="14" width="20" height="4" fill="#38E58D" opacity="0.55"/>
+    <rect x="1020" y="14" width="32" height="4" fill="#4DEEEA" opacity="0.55"/>
+
+    <!-- Center Pixel Coin / Gem Trio -->
+    <rect x="572" y="12" width="8" height="8" fill="#4DEEEA"/>
+    <rect x="592" y="8" width="16" height="16" fill="#F7C948"/>
+    <rect x="596" y="12" width="8" height="8" fill="#FFF3B0"/>
+    <rect x="620" y="12" width="8" height="8" fill="#38E58D"/>
+  </g>
+</svg>

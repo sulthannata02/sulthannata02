@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none" role="img" aria-label="Sulthan Farras Nata Saputra - 16-Bit Retro RPG Developer Profile Banner">
+  <defs>
+    <linearGradient id="sky-16" x1="0" y1="0" x2="0" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0F21"/>
+      <stop offset="55%" stop-color="#151936"/>
+      <stop offset="100%" stop-color="#1D2247"/>
+    </linearGradient>
+    <style>
+      .px { shape-rendering: crispEdges; }
+      .mono { font-family: 'Cascadia Mono', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Notched 16-bit Outer Window Shell -->
+  <g class="px">
+    <rect x="8" y="0" width="1184" height="390" fill="#070812"/>
+    <rect x="0" y="8" width="1200" height="374" fill="#070812"/>
+    <rect x="12" y="4" width="1176" height="382" fill="#8FA2D8"/>
+    <rect x="4" y="12" width="1192" height="366" fill="#8FA2D8"/>
+    <rect x="16" y="8" width="1168" height="374" fill="#232952"/>
+    <rect x="8" y="16" width="1184" height="358" fill="#232952"/>
+    <rect x="16" y="16" width="1168" height="358" fill="url(#sky-16)"/>
+
+    <!-- Far Sky Layer: Pixel Stars & Crescent Moon -->
+    <rect x="1080" y="38" width="24" height="24" fill="#F7C948"/>
+    <rect x="1076" y="42" width="32" height="16" fill="#F7C948"/>
+    <rect x="1088" y="40" width="20" height="18" fill="#0F1228"/>
+    <rect x="1092" y="38" width="16" height="16" fill="#0F1228"/>
+
+    <g fill="#F7C948">
+      <rect x="88" y="36" width="4" height="4"/>
+      <rect x="310" y="28" width="4" height="4"/>
+      <rect x="460" y="40" width="4" height="4"/>
+      <rect x="615" y="26" width="4" height="4"/>
+      <rect x="780" y="34" width="4" height="4"/>
+      <rect x="940" y="30" width="4" height="4"/>
+      <rect x="1142" y="70" width="4" height="4"/>
+    </g>
+    <g fill="#4DEEEA" opacity="0.85">
+      <rect x="240" y="54" width="4" height="4"/>
+      <rect x="520" y="32" width="4" height="4"/>
+      <rect x="690" y="48" width="4" height="4"/>
+      <rect x="870" y="52" width="4" height="4"/>
+      <rect x="1010" y="44" width="4" height="4"/>
+    </g>
+
+    <!-- Distant Pixel Clouds -->
+    <g fill="#262D5B" opacity="0.85">
+      <rect x="330" y="64" width="72" height="12"/><rect x="346" y="54" width="40" height="10"/>
+      <rect x="730" y="56" width="84" height="12"/><rect x="748" y="46" width="46" height="10"/>
+      <rect x="955" y="72" width="68" height="10"/><rect x="970" y="64" width="36" height="8"/>
+    </g>
+
+    <!-- Mid-Layer: Stepped Pixel Mountains & Server Citadel Silhouette -->
+    <g fill="#191E40">
+      <rect x="16" y="290" width="1168" height="84"/>
+      <rect x="48" y="266" width="120" height="24"/><rect x="80" y="246" width="56" height="20"/>
+      <rect x="260" y="256" width="144" height="34"/><rect x="296" y="236" width="72" height="20"/>
+      <rect x="500" y="264" width="160" height="26"/><rect x="536" y="244" width="88" height="20"/>
+      <rect x="760" y="254" width="136" height="36"/><rect x="796" y="232" width="64" height="22"/>
+      <rect x="980" y="262" width="168" height="28"/><rect x="1016" y="240" width="96" height="22"/>
+    </g>
+
+    <!-- Foreground Pixel Citadel Towers & Lit Windows -->
+    <g fill="#121633">
+      <rect x="16" y="302" width="1168" height="72"/>
+      <rect x="1020" y="254" width="48" height="48"/><rect x="1084" y="238" width="56" height="64"/>
+      <rect x="1096" y="226" width="32" height="12"/>
+    </g>
+    <g fill="#F7C948" opacity="0.75">
+      <rect x="1032" y="266" width="6" height="8"/><rect x="1048" y="266" width="6" height="8"/>
+      <rect x="1096" y="252" width="6" height="8"/><rect x="1116" y="252" width="6" height="8"/>
+      <rect x="1096" y="270" width="6" height="8"/><rect x="1116" y="270" width="6" height="8"/>
+    </g>
+
+    <!-- Foreground Pixel Ground Bricks -->
+    <rect x="16" y="356" width="1168" height="6" fill="#38E58D"/>
+    <rect x="16" y="362" width="1168" height="12" fill="#176143"/>
+    <g fill="#22855C">
+      <rect x="32" y="366" width="24" height="4"/><rect x="96" y="366" width="24" height="4"/>
+      <rect x="160" y="366" width="24" height="4"/><rect x="224" y="366" width="24" height="4"/>
+      <rect x="288" y="366" width="24" height="4"/><rect x="352" y="366" width="24" height="4"/>
+      <rect x="416" y="366" width="24" height="4"/><rect x="480" y="366" width="24" height="4"/>
+      <rect x="544" y="366" width="24" height="4"/><rect x="608" y="366" width="24" height="4"/>
+      <rect x="672" y="366" width="24" height="4"/><rect x="736" y="366" width="24" height="4"/>
+      <rect x="800" y="366" width="24" height="4"/><rect x="864" y="366" width="24" height="4"/>
+      <rect x="928" y="366" width="24" height="4"/><rect x="992" y="366" width="24" height="4"/>
+      <rect x="1056" y="366" width="24" height="4"/><rect x="1120" y="366" width="24" height="4"/>
+    </g>
+
+    <!-- LEFT CHARACTER STATUS PANEL (RPG Window) -->
+    <rect x="40" y="34" width="196" height="236" fill="#070812"/>
+    <rect x="44" y="38" width="188" height="228" fill="#C8D3F5"/>
+    <rect x="48" y="42" width="180" height="220" fill="#141830"/>
+    <!-- Portrait Box -->
+    <rect x="66" y="54" width="144" height="106" fill="#0B0E20" stroke="#4D5A94" stroke-width="2"/>
+
+    <!-- Handcrafted 16-Bit Pixel Developer Sprite (6px grid, centered around x=102, y=64) -->
+    <g transform="translate(102, 62)">
+      <!-- Headphones Band -->
+      <rect x="18" y="0" width="36" height="6" fill="#4DEEEA"/>
+      <rect x="12" y="6" width="6" height="18" fill="#249EA8"/>
+      <rect x="54" y="6" width="6" height="18" fill="#249EA8"/>
+      <!-- Dark Hair -->
+      <rect x="18" y="6" width="36" height="12" fill="#232030"/>
+      <rect x="12" y="12" width="12" height="12" fill="#232030"/>
+      <rect x="48" y="12" width="12" height="12" fill="#232030"/>
+      <!-- Headphones Ear Cups -->
+      <rect x="6" y="24" width="12" height="24" fill="#4DEEEA"/>
+      <rect x="54" y="24" width="12" height="24" fill="#4DEEEA"/>
+      <rect x="0" y="30" width="6" height="12" fill="#249EA8"/>
+      <rect x="66" y="30" width="6" height="12" fill="#249EA8"/>
+      <!-- Face -->
+      <rect x="18" y="18" width="36" height="30" fill="#E6AE86"/>
+      <rect x="24" y="24" width="6" height="6" fill="#141830"/>
+      <rect x="42" y="24" width="6" height="6" fill="#141830"/>
+      <rect x="24" y="24" width="3" height="3" fill="#FFFFFF"/>
+      <rect x="42" y="24" width="3" height="3" fill="#FFFFFF"/>
+      <!-- Smile -->
+      <rect x="30" y="36" width="12" height="4" fill="#A86948"/>
+      <!-- Neck -->
+      <rect x="30" y="48" width="12" height="6" fill="#C78A62"/>
+      <!-- Navy Hoodie -->
+      <rect x="12" y="54" width="48" height="36" fill="#2B3D70"/>
+      <rect x="6" y="60" width="6" height="30" fill="#1F2D54"/>
+      <rect x="60" y="60" width="6" height="30" fill="#1F2D54"/>
+      <rect x="24" y="54" width="24" height="10" fill="#1D284D"/>
+      <rect x="30" y="54" width="12" height="6" fill="#E2EAF8"/>
+      <!-- Drawstrings -->
+      <rect x="26" y="64" width="4" height="16" fill="#8FA2D8"/>
+      <rect x="42" y="64" width="4" height="16" fill="#8FA2D8"/>
+      <!-- Glowing Cyan Terminal Badge on Chest -->
+      <rect x="32" y="76" width="8" height="6" fill="#38E58D"/>
+    </g>
+
+    <!-- HP / MP / EXP Pixel Bars -->
+    <text x="138" y="178" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#F7C948">LV.26 · BACKEND</text>
+
+    <text x="60" y="200" class="mono" font-size="11" font-weight="700" fill="#38E58D">HP</text>
+    <g fill="#38E58D">
+      <rect x="84" y="191" width="12" height="10"/><rect x="99" y="191" width="12" height="10"/>
+      <rect x="114" y="191" width="12" height="10"/><rect x="129" y="191" width="12" height="10"/>
+      <rect x="144" y="191" width="12" height="10"/><rect x="159" y="191" width="12" height="10"/>
+      <rect x="174" y="191" width="12" height="10"/><rect x="189" y="191" width="12" height="10"/>
+    </g>
+
+    <text x="60" y="222" class="mono" font-size="11" font-weight="700" fill="#4DEEEA">MP</text>
+    <g fill="#4DEEEA">
+      <rect x="84" y="213" width="12" height="10"/><rect x="99" y="213" width="12" height="10"/>
+      <rect x="114" y="213" width="12" height="10"/><rect x="129" y="213" width="12" height="10"/>
+      <rect x="144" y="213" width="12" height="10"/><rect x="159" y="213" width="12" height="10"/>
+      <rect x="174" y="213" width="12" height="10"/><rect x="189" y="213" width="12" height="10"/>
+    </g>
+
+    <text x="60" y="244" class="mono" font-size="11" font-weight="700" fill="#F7C948">XP</text>
+    <g fill="#F7C948">
+      <rect x="84" y="235" width="12" height="10"/><rect x="99" y="235" width="12" height="10"/>
+      <rect x="114" y="235" width="12" height="10"/><rect x="129" y="235" width="12" height="10"/>
+      <rect x="144" y="235" width="12" height="10"/><rect x="159" y="235" width="12" height="10"/>
+    </g>
+    <rect x="174" y="235" width="12" height="10" fill="#2A3161"/>
+    <rect x="189" y="235" width="12" height="10" fill="#2A3161"/>
+
+    <!-- MAIN RPG DIALOGUE WINDOW -->
+    <rect x="256" y="34" width="904" height="236" fill="#070812"/>
+    <rect x="260" y="38" width="896" height="228" fill="#C8D3F5"/>
+    <rect x="264" y="42" width="888" height="220" fill="#141830"/>
+    <rect x="268" y="46" width="880" height="212" fill="none" stroke="#2D3561" stroke-width="2"/>
+
+    <!-- Dialogue Header Tag -->
+    <rect x="286" y="60" width="398" height="26" fill="#20264C" stroke="#4D5A94" stroke-width="2"/>
+    <!-- Pixel Star Icon -->
+    <rect x="298" y="68" width="10" height="10" fill="#F7C948"/>
+    <rect x="301" y="65" width="4" height="16" fill="#F7C948"/>
+    <rect x="295" y="71" width="16" height="4" fill="#F7C948"/>
+    <text x="320" y="78" class="mono" font-size="12.5" font-weight="700" fill="#4DEEEA">PLAYER 1: @sulthannata02 · INFORMATICS</text>
+
+    <!-- Main Name -->
+    <text x="286" y="132" class="sans" font-size="38" font-weight="800" fill="#F8FAFF" letter-spacing="-0.5">Sulthan Farras Nata Saputra</text>
+
+    <!-- Role Subtitle -->
+    <text x="286" y="164" class="sans" font-size="16.5" font-weight="600" fill="#CBD6F6">Backend-Focused Web Developer  ·  API Architecture &amp; Full-Stack Builder</text>
+
+    <!-- Command Loadout Box -->
+    <rect x="286" y="182" width="844" height="36" fill="#0D1024" stroke="#38E58D" stroke-width="2"/>
+    <text x="302" y="205" class="mono" font-size="13.5" font-weight="700">
+      <tspan fill="#38E58D">&gt; EQUIPPED: </tspan>
+      <tspan fill="#F8FAFF">Go · PHP / Laravel · Java / Spring · Python · MySQL · PostgreSQL</tspan>
+    </text>
+
+    <!-- Dialogue Bottom Meta -->
+    <text x="286" y="244" class="mono" font-size="12.5" font-weight="700" fill="#93A3D6">QUEST STATUS: BUILDING CLEAN APIS &amp; FULL-STACK SYSTEMS</text>
+    <text x="1130" y="244" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#B58BFF">▼ NEXT ERA: WEB3 (2026+)</text>
+
+    <!-- BOTTOM 4 RETRO STAT SLOTS -->
+    <g transform="translate(40, 290)">
+      <rect x="0" y="0" width="266" height="52" fill="#070812"/>
+      <rect x="2" y="2" width="262" height="48" fill="#4DEEEA"/>
+      <rect x="5" y="5" width="256" height="42" fill="#141830"/>
+      <text x="22" y="23" class="mono" font-size="11" font-weight="700" fill="#4DEEEA">QUESTS / REPOS</text>
+      <text x="22" y="40" class="mono" font-size="15" font-weight="700" fill="#F8FAFF">16 Public Repos</text>
+
+      <rect x="286" y="0" width="266" height="52" fill="#070812"/>
+      <rect x="288" y="2" width="262" height="48" fill="#38E58D"/>
+      <rect x="291" y="5" width="256" height="42" fill="#141830"/>
+      <text x="308" y="23" class="mono" font-size="11" font-weight="700" fill="#38E58D">TOTAL XP</text>
+      <text x="308" y="40" class="mono" font-size="15" font-weight="700" fill="#F8FAFF">968+ Contributions</text>
+
+      <rect x="572" y="0" width="266" height="52" fill="#070812"/>
+      <rect x="574" y="2" width="262" height="48" fill="#F7C948"/>
+      <rect x="577" y="5" width="256" height="42" fill="#141830"/>
+      <text x="594" y="23" class="mono" font-size="11" font-weight="700" fill="#F7C948">MAX COMBO</text>
+      <text x="594" y="40" class="mono" font-size="15" font-weight="700" fill="#F8FAFF">10-Day Best Streak</text>
+
+      <rect x="858" y="0" width="262" height="52" fill="#070812"/>
+      <rect x="860" y="2" width="258" height="48" fill="#B58BFF"/>
+      <rect x="863" y="5" width="252" height="42" fill="#141830"/>
+      <text x="880" y="23" class="mono" font-size="11" font-weight="700" fill="#B58BFF">DATA STORES</text>
+      <text x="880" y="40" class="mono" font-size="15" font-weight="700" fill="#F8FAFF">MySQL · PostgreSQL</text>
+    </g>
+  </g>
+</svg>
