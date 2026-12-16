@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="205" viewBox="0 0 580 205" fill="none" role="img" aria-label="API-gudang - Go Fiber Warehouse REST API">
+  <defs>
+    <linearGradient id="cp2-bg" x1="0" y1="0" x2="580" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C2D1DD"/><stop offset="100%" stop-color="#A4B6C6"/>
+    </linearGradient>
+    <linearGradient id="cp2-tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#354E68"/><stop offset="100%" stop-color="#1D2E40"/>
+    </linearGradient>
+    <linearGradient id="cp2-chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2EDF5"/><stop offset="100%" stop-color="#C1D1DF"/>
+    </linearGradient>
+    <linearGradient id="cp2-cta" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#318494"/><stop offset="100%" stop-color="#1E5F6E"/>
+    </linearGradient>
+    <filter id="cp2-elev" x="-6%" y="-10%" width="112%" height="126%">
+      <feDropShadow dx="4" dy="5" stdDeviation="4" flood-color="#485E72" flood-opacity="0.3"/>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="576" height="201" rx="24" fill="url(#cp2-bg)" stroke="#DCE7F0" stroke-width="1.5"/>
+
+  <g filter="url(#cp2-elev)">
+    <rect x="24" y="22" width="64" height="64" rx="18" fill="url(#cp2-tile)" stroke="#557390" stroke-width="1.2"/>
+    <path d="M56 36 L73 45 L73 63 L56 72 L39 63 L39 45 Z" stroke="#8EC5C7" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+    <path d="M56 72 V54 M73 45 L56 54 M39 45 L56 54" stroke="#8EC5C7" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <text x="104" y="45" class="sans" font-size="21" font-weight="800" fill="#111C28">API-gudang</text>
+  <text x="104" y="69" class="sans" font-size="13.5" font-weight="700" fill="#1D5B69">Warehouse &amp; Inventory REST API</text>
+
+  <rect x="448" y="24" width="108" height="28" rx="14" fill="url(#cp2-chip)" stroke="#EDF4F9"/>
+  <text x="502" y="42" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#192A3A">Go · Fiber</text>
+
+  <text x="26" y="114" class="sans" font-size="13.5" font-weight="600" fill="#233648">Role-based access control (admin &amp; staff) powered by JWT</text>
+  <text x="26" y="135" class="sans" font-size="13.5" font-weight="600" fill="#233648">authentication and automated stock sync via GORM + MySQL.</text>
+
+  <g class="sans" font-size="12" font-weight="700" fill="#182838">
+    <rect x="24" y="155" width="52" height="30" rx="10" fill="url(#cp2-chip)" stroke="#EDF4F9"/><text x="50" y="174" text-anchor="middle">Go</text>
+    <rect x="84" y="155" width="66" height="30" rx="10" fill="url(#cp2-chip)" stroke="#EDF4F9"/><text x="117" y="174" text-anchor="middle">Fiber</text>
+    <rect x="158" y="155" width="68" height="30" rx="10" fill="url(#cp2-chip)" stroke="#EDF4F9"/><text x="192" y="174" text-anchor="middle">GORM</text>
+    <rect x="234" y="155" width="58" height="30" rx="10" fill="url(#cp2-chip)" stroke="#EDF4F9"/><text x="263" y="174" text-anchor="middle">JWT</text>
+    <rect x="300" y="155" width="74" height="30" rx="10" fill="url(#cp2-chip)" stroke="#EDF4F9"/><text x="337" y="174" text-anchor="middle">MySQL</text>
+  </g>
+
+  <g filter="url(#cp2-elev)">
+    <rect x="424" y="152" width="132" height="36" rx="18" fill="url(#cp2-cta)"/>
+    <rect x="432" y="153.5" width="116" height="2" rx="1" fill="#9BD5DD" opacity="0.45"/>
+    <text x="490" y="175" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#F8FAFC">View Repo ▶</text>
+  </g>
+</svg>

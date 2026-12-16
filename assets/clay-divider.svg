@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" fill="none" role="img" aria-label="Claymorphic Groove Divider">
+  <defs>
+    <linearGradient id="cd-groove" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8EA2B4" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#6F8496" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#4A647A" stop-opacity="0.75"/>
+      <stop offset="85%" stop-color="#6F8496" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8EA2B4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cd-pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#358898"/>
+      <stop offset="100%" stop-color="#1E5D6B"/>
+    </linearGradient>
+    <style>
+      @keyframes pill-glide {
+        0%, 100% { transform: translateX(-28px); }
+        50%      { transform: translateX(28px); }
+      }
+      .glide { animation: pill-glide 6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="40" y="14" width="1120" height="4" rx="2" fill="url(#cd-groove)"/>
+  <rect x="40" y="18" width="1120" height="1.5" rx="0.75" fill="#DCE7F0" opacity="0.45"/>
+  <g class="glide">
+    <rect x="564" y="10" width="72" height="12" rx="6" fill="url(#cd-pill)"/>
+    <rect x="570" y="11.5" width="60" height="2" rx="1" fill="#A5D8DF" opacity="0.55"/>
+  </g>
+</svg>
