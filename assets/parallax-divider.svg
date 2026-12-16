@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" fill="none" role="img" aria-label="Parallax Circuit Divider">
+  <defs>
+    <clipPath id="div-clip">
+      <rect x="0" y="0" width="1200" height="44"/>
+    </clipPath>
+    <linearGradient id="rail-grad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#00F5D4" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="80%" stop-color="#10B981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes div-slow { 0% { transform: translateX(0px); } 100% { transform: translateX(-1200px); } }
+      @keyframes div-fast { 0% { transform: translateX(-1200px); } 100% { transform: translateX(0px); } }
+      .d-slow { animation: div-slow 24s linear infinite; }
+      .d-fast { animation: div-fast 12s linear infinite; }
+    </style>
+    <g id="div-ticks-a">
+      <line x1="80" y1="14" x2="80" y2="30" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="220" y1="17" x2="220" y2="27" stroke="#00F5D4" stroke-opacity="0.35" stroke-width="1.2"/>
+      <line x1="380" y1="14" x2="380" y2="30" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="540" y1="17" x2="540" y2="27" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <line x1="700" y1="14" x2="700" y2="30" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="860" y1="17" x2="860" y2="27" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
+      <line x1="1020" y1="14" x2="1020" y2="30" stroke="#1E293B" stroke-width="1.2"/>
+      <line x1="1140" y1="17" x2="1140" y2="27" stroke="#00F5D4" stroke-opacity="0.35" stroke-width="1.2"/>
+    </g>
+    <g id="div-pulses-b">
+      <rect x="60" y="20.5" width="38" height="3" rx="1.5" fill="#00F5D4" opacity="0.55"/>
+      <rect x="340" y="20.5" width="24" height="3" rx="1.5" fill="#38BDF8" opacity="0.5"/>
+      <rect x="660" y="20.5" width="44" height="3" rx="1.5" fill="#10B981" opacity="0.5"/>
+      <rect x="970" y="20.5" width="28" height="3" rx="1.5" fill="#00F5D4" opacity="0.55"/>
+    </g>
+  </defs>
+  <g clip-path="url(#div-clip)">
+    <line x1="20" y1="22" x2="1180" y2="22" stroke="url(#rail-grad)" stroke-width="1.2"/>
+    <g class="d-slow">
+      <use href="#div-ticks-a" x="0" y="0"/>
+      <use href="#div-ticks-a" x="1200" y="0"/>
+    </g>
+    <g class="d-fast">
+      <use href="#div-pulses-b" x="0" y="0"/>
+      <use href="#div-pulses-b" x="1200" y="0"/>
+    </g>
+    <!-- Center Node Diamond -->
+    <polygon points="600,12 610,22 600,32 590,22" fill="#050814" stroke="#00F5D4" stroke-width="1.5"/>
+    <circle cx="600" cy="22" r="2.5" fill="#10B981"/>
+  </g>
+</svg>
